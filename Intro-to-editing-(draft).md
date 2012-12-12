@@ -28,9 +28,11 @@ Here's a quick list of useful and basic combinations, most are covered by the tu
 
 <kbd>C-x C-c</kbd> - Quit Emacs
 
+The tutorial covers all these and more, so give it a read through and get hacking!
+
 # Working with paredit
 
-Emacs Live comes bundled with paredit which keeps your parens and square brackets balanced at all times. It takes some getting used to but makes working with Lisp expressions (sets of parens) much easier. 
+Emacs Live comes bundled with paredit which keeps your parens and square brackets balanced at all times. It takes some getting used to but makes manipulating Lisp expressions (sets of parens) much quicker.
 
 One stumbling block for me is that you won't be allowed to remove closing parens. The closing paren will instead be removed when you remove it's opening match. But you can't remove that before the expression is empty. For example if you have a buffer like this (pipe represents the cursor):
 
@@ -38,7 +40,7 @@ One stumbling block for me is that you won't be allowed to remove closing parens
 (|saw)
 ```
 
-You can't backspace to delete the whole form. You have to first remove the `saw`. Thankfully paredit gives you a number of commands to move text around.
+You can't backspace to delete the whole form. You have to first remove the `saw`. Thankfully paredit gives you a number of commands to move inner expressions out of the way.
 
 The main manipulations key commands are:
 
@@ -52,3 +54,4 @@ The main manipulations key commands are:
 
 As a beginner you may find stumble upon some ways to unbalance the parens. If this happens use <kbd>C-q )</kbd> to force insert a close paren. Once the parens are balanced you can go back to editing as usual.
 
+To see all the paredit commands and get more info about how it works check out [the source](http://mumble.net/~campbell/emacs/paredit.el) and look for "setq paredit-commands"
