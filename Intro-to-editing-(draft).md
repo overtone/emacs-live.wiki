@@ -50,5 +50,5 @@ The main manipulations key commands are:
 
 <kbd>C-{</kbd> - "Barf" the current expression out to the left of it's parent expression
 
-As a beginner you may find stumble upon some ways to unbalance the parens. If this happens use <kbd>C-q )</kbd> to insert a literal close paren. Once the parens are balanced you can go back to editing as usual.
+As a beginner you may find stumble upon some ways to unbalance the parens. If this happens use <kbd>C-q )</kbd> to force insert a close paren. Once the parens are balanced you can go back to editing as usual.
 
