@@ -5,3 +5,4 @@ This page collects a list of Emacs Live packs created and shared by our communit
 * [whitespace-pack](https://github.com/cap10morgan/whitespace-pack) [maintainer: [cap10morgan](https://github.com/cap10morgan)] - enables whitespace-mode & configures it to play nicely with the rest of Emacs Live
 * [install-packages-pack](https://github.com/ardumont/install-packages-pack) [maintainer: [ardumont](https://github.com/ardumont)] - enables the mean to install standard emacs packages through marmalade, milkbox, etc...
 * [blog-pack](https://github.com/ardumont/blog-pack) [maintainer: [ardumont](https://github.com/ardumont)] - enables blogging using [org-mode](http://orgmode.org/) and [org2blog](https://github.com/punchagan/org2blog) and [wordpress](https://wordpress.org/)
+* [coffeescript-pack](https://github.com/cap10morgan/coffeescript-pack) [maintainer: [cap10morgan](https://github.com/cap10morgan)] - adds coffee-mode and sets indentation width to 2.
