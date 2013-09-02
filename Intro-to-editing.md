@@ -52,6 +52,14 @@ The main manipulations key commands are:
 
 <kbd>C-{</kbd> - "Barf" the current expression out to the left of it's parent expression
 
+<kbd>C-M-j</kbd> - Wrap the closest closing paren around the next expression: `(|) saw` to `(|saw)`
+
+<kbd>C-M-y</kbd> - Opposite the above, pull the nearest closing paren closer to the opening, leaving one expression outside: `(|saw)` to `(|) saw`. Note, you can then delete empty parens with <kbd>Del</kbd>
+
+<kbd>C-M-e</kbd> - Move the closest opening paren forward, over the next expression: `(|saw)` to `|saw()`
+
+<kbd>C-M-s</kbd> - Move the closest opening paren back, enclosing the previous expression: `saw(|)` to `(saw|)`
+
 As a beginner you may find stumble upon some ways to unbalance the parens. If this happens use <kbd>C-q )</kbd> to force insert a close paren. Once the parens are balanced you can go back to editing as usual.
 
 To see all the paredit commands and get more info about how it works check out [the source](http://mumble.net/~campbell/emacs/paredit.el) and look for "setq paredit-commands"
